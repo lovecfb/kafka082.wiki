@@ -1,7 +1,7 @@
 Welcome to the kafka082 wiki!
 
-一、Getting Started
-1、1  Introduction（简介）
+# 一、Getting Started
+## 1、1  Introduction（简介）
 Kafka是一个分布式、分区的、数据备份的日志收集系统。Kafka使用了一种的独特的方式提供了消息传递的功能。
 
 这以为这什么呢？
