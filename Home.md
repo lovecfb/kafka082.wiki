@@ -3,13 +3,14 @@ Welcome to the kafka082 wiki!
 # 一、Getting Started
 ## 1、1  Introduction（简介）
 Kafka是一个分布式、分区的、数据备份的日志收集系统。Kafka使用了一种的独特的方式提供了消息传递的功能。
-
 这以为这什么呢？
+
 首先，我们回顾一下消息系统的基本术语：
-	Kafka中划分消息类别（逻辑上的划分），使用主题（Topic）。
-	发布消息到Kafka topic的进程，称为生产者（producer）。
-	从topic订阅并处理消息的进程，称为消费者（consumer）。
-	Kafka有一个或者多个服务器组成，每个服务器称为代理（broker）。
+* Kafka中划分消息类别（逻辑上的划分），使用主题（Topic）。
+* 发布消息到Kafka topic的进程，称为生产者（producer）。
+* 从topic订阅并处理消息的进程，称为消费者（consumer）。
+* Kafka有一个或者多个服务器组成，每个服务器称为代理（broker）。
+
 因此，从宏观上来看（如下图所示），生产者通过网络向Kafka集群发送消息，而Kafka集群又将这些消息提供给消费者:
  
 Topics and Logs （主题和日志）
